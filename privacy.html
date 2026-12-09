@@ -23,11 +23,13 @@
   Videos auf seinen eigenen YouTube-Kanal hochlädt. Es wird von niemand anderem genutzt.</p>
   <p><strong>Verwendete Google-Berechtigungen:</strong> Das Werkzeug nutzt die YouTube API Services mit den
   OAuth-Bereichen <code>youtube.upload</code> (Videos hochladen) und <code>youtube.force-ssl</code> (Titel,
-  Beschreibung, Tags, Untertitel und Thumbnail der eigenen Videos verwalten). Diese Berechtigungen werden
-  ausschließlich für den Kanal des Inhabers verwendet.</p>
+  Beschreibung, Tags, Untertitel und Thumbnail der eigenen Videos verwalten) sowie die YouTube Analytics API mit
+  <code>yt-analytics.readonly</code> (Statistiken des eigenen Kanals lesen, z. B. Aufrufe und Wiedergabezeit, für einen
+  täglichen privaten Bericht an den Inhaber). Diese Berechtigungen werden ausschließlich für den Kanal des Inhabers verwendet.</p>
   <p><strong>Gespeicherte Daten:</strong> Das OAuth-Token wird nur lokal auf dem Computer des Inhabers gespeichert.
   Es werden keine Daten von anderen Personen erhoben. Es werden keine Daten verkauft, weitergegeben oder an
-  Dritte übermittelt. Es gibt keine Analyse-, Tracking- oder Werbedienste. Diese Website setzt keine Cookies.</p>
+  Dritte übermittelt. Die gelesenen Kanalstatistiken werden nur lokal beim Inhaber gespeichert und höchstens 30 Tage
+  aufbewahrt bzw. bei Widerruf gelöscht. Diese Website nutzt keine Tracking- oder Werbedienste und setzt keine Cookies.</p>
   <p><strong>Widerruf:</strong> Der Zugriff kann jederzeit unter
   <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> widerrufen werden;
   danach wird das lokale Token gelöscht.</p>
@@ -44,10 +46,13 @@
   videos to his own YouTube channel. Nobody else uses it.</p>
   <p><strong>Google permissions used:</strong> The tool uses YouTube API Services with the OAuth scopes
   <code>youtube.upload</code> (upload videos) and <code>youtube.force-ssl</code> (manage title, description, tags,
-  captions and thumbnail of the owner's own videos). These permissions are used only for the owner's channel.</p>
+  captions and thumbnail of the owner's own videos), plus the YouTube Analytics API with
+  <code>yt-analytics.readonly</code> (read the owner's own channel statistics, e.g. views and watch time, for a private
+  daily report to the owner). These permissions are used only for the owner's channel.</p>
   <p><strong>Data stored:</strong> The OAuth token is stored only locally on the owner's computer. No data is
-  collected from other people. No data is sold, shared with or transferred to third parties. There are no
-  analytics, tracking or advertising services. This website sets no cookies.</p>
+  collected from other people. No data is sold, shared with or transferred to third parties. Channel statistics
+  that are read are stored only locally on the owner's computer, kept for at most 30 days, and deleted on revocation.
+  This website uses no tracking or advertising services and sets no cookies.</p>
   <p><strong>Revocation:</strong> Access can be revoked at any time at
   <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>; the local token
   is then deleted.</p>
